@@ -1,5 +1,5 @@
 """Build one RSS feed of NFL arrival galleries. pip install requests beautifulsoup4 feedgen"""
-import json, pathlib
+import json, pathlib, re
 from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 import requests
@@ -24,6 +24,26 @@ def meta(page, prop):
     tag = page.find("meta", property=prop)
     return tag.get("content") if tag else None
 
+UNKNOWN = "2000-01-01T00:00:00+00:00"  # undated galleries sink to the bottom
+MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+
+def text_date(text):
+    m = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2}), (20\d\d)", text or "")
+    if not m:
+        return None
+    try:
+        return datetime(int(m[3]), MONTHS.index(m[1].lower()) + 1, int(m[2]), 12, tzinfo=timezone.utc).isoformat()
+    except ValueError:
+        return None
+
+def find_date(page):
+    published = re.search(r'"datePublished"\s*:\s*"(20[^"]+)"', str(page))
+    return (meta(page, "article:published_time")
+            or (published[1] if published else None)
+            or text_date(meta(page, "og:title"))
+            or text_date(meta(page, "og:description"))
+            or UNKNOWN)
+
 def find_links(site):
     base, found = f"https://www.{site}.com", set()
     for path in PATHS:
@@ -43,7 +63,8 @@ seen = json.loads(STATE.read_text()) if STATE.exists() else {}
 for site in SITES:
     links = find_links(site)
     print(f"{site}: {len(links)} arrival links")
-    for url in links - seen.keys():
+    old = {u for u, i in seen.items() if i["team"] == site and i.get("v") != 2}
+    for url in (links - seen.keys()) | old:
         try:
             page = soup(url)
         except requests.RequestException as e:
@@ -53,7 +74,8 @@ for site in SITES:
             "title": meta(page, "og:title") or url,
             "image": meta(page, "og:image"),
             "team": site,
-            "date": meta(page, "article:published_time") or datetime.now(timezone.utc).isoformat(),
+            "date": find_date(page),
+            "v": 2,
         }
 STATE.write_text(json.dumps(seen, indent=1))
 
