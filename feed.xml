@@ -6,7 +6,14 @@
     <description>Arrival photo galleries from all 32 teams</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 22:53:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:47:53 +0000</lastBuildDate>
+    <item>
+      <title>[houstontexans] Texans at Eagles | Week 16, Player Arrivals</title>
+      <link>https://www.houstontexans.com/photos/texans-at-eagles-week-16-player-arrivals</link>
+      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/texans/xepny2nstm8wpxxgkcix"&gt;</description>
+      <guid isPermaLink="false">https://www.houstontexans.com/photos/texans-at-eagles-week-16-player-arrivals</guid>
+      <pubDate>Thu, 24 Dec 2026 22:25:00 +0000</pubDate>
+    </item>
     <item>
       <title>[chiefs] Photos: Chiefs Arrive for Regular Season Week 15 vs. Patriots</title>
       <link>https://www.chiefs.com/photos/photos-chiefs-arrive-for-regular-season-week-15-vs-patriots</link>
@@ -1406,13 +1413,6 @@
       <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/texans/kc2p1uvy0kxwy79myi27"&gt;</description>
       <guid isPermaLink="false">https://www.houstontexans.com/photos/texans-vs-bengals-week-2-player-arrivals</guid>
       <pubDate>Sun, 20 Sep 2026 14:04:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[philadelphiaeagles] Commanders vs. Eagles | Arrival Photo Gallery | September 13, 2026</title>
-      <link>https://www.philadelphiaeagles.com/photos/commanders-vs-eagles-arrival-photo-gallery-september-13-2026-nfl-week-1</link>
-      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/eagles/newa2ts0yhq287abh1yi"&gt;</description>
-      <guid isPermaLink="false">https://www.philadelphiaeagles.com/photos/commanders-vs-eagles-arrival-photo-gallery-september-13-2026-nfl-week-1</guid>
-      <pubDate>Sun, 13 Sep 2026 19:02:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
