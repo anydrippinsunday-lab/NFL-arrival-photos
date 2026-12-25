@@ -6,7 +6,14 @@
     <description>Arrival photo galleries from all 32 teams</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 18:56:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:51:18 +0000</lastBuildDate>
+    <item>
+      <title>[buffalobills] Fit Check | Bills at Broncos | Week 16</title>
+      <link>https://www.buffalobills.com/photos/fit-check-bills-at-broncos-week-16</link>
+      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/phlkcnnnyt0bvqgguevo"&gt;</description>
+      <guid isPermaLink="false">https://www.buffalobills.com/photos/fit-check-bills-at-broncos-week-16</guid>
+      <pubDate>Fri, 25 Dec 2026 19:13:45 +0000</pubDate>
+    </item>
     <item>
       <title>[packers] Arrival Photos: Packers walk into stadium for Christmas Day matchup vs. Bears</title>
       <link>https://www.packers.com/photos/arrival-photos-packers-walk-into-stadium-for-christmas-day-matchup-vs-bears-week-16-2026</link>
@@ -1405,13 +1412,6 @@
       <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/eagles/poi2tyosi4xrqhmfhfww"&gt;</description>
       <guid isPermaLink="false">https://www.philadelphiaeagles.com/photos/eagles-at-titans-arrival-photo-gallery-september-20-2026-nfl-week-2</guid>
       <pubDate>Sun, 20 Sep 2026 15:38:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[atlantafalcons] Arrival Photos | Week 2 Falcons vs Panthers</title>
-      <link>https://www.atlantafalcons.com/photos/arrival-photos-week-2-falcons-vs-panthers</link>
-      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/falcons/yvh9rbf08sgngsucrjbj"&gt;</description>
-      <guid isPermaLink="false">https://www.atlantafalcons.com/photos/arrival-photos-week-2-falcons-vs-panthers</guid>
-      <pubDate>Sun, 20 Sep 2026 15:23:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
