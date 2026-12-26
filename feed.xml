@@ -6,7 +6,14 @@
     <description>Arrival photo galleries from all 32 teams</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 19:45:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:35 +0000</lastBuildDate>
+    <item>
+      <title>[colts] Colts arrive at Lucas Oil Stadium for Week 16 vs. Bengals</title>
+      <link>https://www.colts.com/photos/colts-arrive-at-lucas-oil-stadium-for-week-16-vs-bengals</link>
+      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/colts/zfmt0zrjvvocorwieold"&gt;</description>
+      <guid isPermaLink="false">https://www.colts.com/photos/colts-arrive-at-lucas-oil-stadium-for-week-16-vs-bengals</guid>
+      <pubDate>Sat, 26 Dec 2026 20:09:00 +0000</pubDate>
+    </item>
     <item>
       <title>[bengals] Bengals Arrival Photos Colts Week 16 2026</title>
       <link>https://www.bengals.com/photos/bengals-colts-arrival-photos-week-16-2026</link>
@@ -1405,13 +1412,6 @@
       <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/colts/qb93saoijjt4ujufmi9y"&gt;</description>
       <guid isPermaLink="false">https://www.colts.com/photos/colts-arrive-at-arrowhead-stadium-for-sunday-night-football-vs-chiefs</guid>
       <pubDate>Sun, 20 Sep 2026 22:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[chicagobears] Arrival Photos: Vikings vs. Bears | 2026 Week 2</title>
-      <link>https://www.chicagobears.com/photos/arrival-photos-vikings-vs-bears-2026-week-2</link>
-      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/sizslzyd1rjrmvkogcxw"&gt;</description>
-      <guid isPermaLink="false">https://www.chicagobears.com/photos/arrival-photos-vikings-vs-bears-2026-week-2</guid>
-      <pubDate>Sun, 20 Sep 2026 20:28:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
