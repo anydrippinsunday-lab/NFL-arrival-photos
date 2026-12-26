@@ -6,7 +6,14 @@
     <description>Arrival photo galleries from all 32 teams</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 18:54:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:45:31 +0000</lastBuildDate>
+    <item>
+      <title>[bengals] Bengals Arrival Photos Colts Week 16 2026</title>
+      <link>https://www.bengals.com/photos/bengals-colts-arrival-photos-week-16-2026</link>
+      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bengals/niymbg2m5fhfo0o7shaf"&gt;</description>
+      <guid isPermaLink="false">https://www.bengals.com/photos/bengals-colts-arrival-photos-week-16-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 19:28:07 +0000</pubDate>
+    </item>
     <item>
       <title>[seahawks] PHOTOS: Seahawks Arrive At Lumen Field For Christmas Night Showdown vs. Los Angeles Rams</title>
       <link>https://www.seahawks.com/photos/photos-seahawks-arrive-at-lumen-field-for-christmas-night-showdown-vs-los-angeles-rams</link>
@@ -1405,13 +1412,6 @@
       <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/sizslzyd1rjrmvkogcxw"&gt;</description>
       <guid isPermaLink="false">https://www.chicagobears.com/photos/arrival-photos-vikings-vs-bears-2026-week-2</guid>
       <pubDate>Sun, 20 Sep 2026 20:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[49ers] Arrival Photos | Dolphins vs. 49ers: Week 2</title>
-      <link>https://www.49ers.com/photos/arrival-photos-dolphins-vs-49ers-week-2-nfl</link>
-      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/lrdngkdncondoikllu8l"&gt;</description>
-      <guid isPermaLink="false">https://www.49ers.com/photos/arrival-photos-dolphins-vs-49ers-week-2-nfl</guid>
-      <pubDate>Sun, 20 Sep 2026 19:45:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
