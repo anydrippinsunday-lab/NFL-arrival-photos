@@ -6,7 +6,14 @@
     <description>Arrival photo galleries from all 32 teams</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 18:54:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:47:26 +0000</lastBuildDate>
+    <item>
+      <title>[49ers] Arrival Photos | 49ers vs. Chiefs: Week 16</title>
+      <link>https://www.49ers.com/photos/arrival-photos-49ers-vs-chiefs-week-16</link>
+      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/ci46enyjndcl0intnmr3"&gt;</description>
+      <guid isPermaLink="false">https://www.49ers.com/photos/arrival-photos-49ers-vs-chiefs-week-16</guid>
+      <pubDate>Sun, 27 Dec 2026 19:26:17 +0000</pubDate>
+    </item>
     <item>
       <title>[chiefs] Photos: Chiefs Arrive for Regular Season Week 16 vs. 49ers</title>
       <link>https://www.chiefs.com/photos/photos-chiefs-arrive-for-regular-season-week-16-vs-49ers</link>
@@ -1404,13 +1411,6 @@
       <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/colts/xf8b7puwpjhvjzcc9egv"&gt;</description>
       <guid isPermaLink="false">https://www.colts.com/photos/indianapolis-colts-arrive-at-tottenham-hotspur-stadium-for-nfl-london-game-against-the-washington-commanders</guid>
       <pubDate>Sun, 04 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[newyorkjets] Jets Arrival Photos for Week 4 vs. Chicago Bears (10/04/2026)</title>
-      <link>https://www.newyorkjets.com/photos/jets-arrival-photo-gallery-chicago-bears-week-4-soldier-field-10-04-2026</link>
-      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/jets/vilejt57n5dmcfvtsvzh"&gt;</description>
-      <guid isPermaLink="false">https://www.newyorkjets.com/photos/jets-arrival-photo-gallery-chicago-bears-week-4-soldier-field-10-04-2026</guid>
-      <pubDate>Sun, 04 Oct 2026 04:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
