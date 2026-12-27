@@ -6,7 +6,14 @@
     <description>Arrival photo galleries from all 32 teams</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 22:46:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:43:02 +0000</lastBuildDate>
+    <item>
+      <title>[jaguars] Pregame Gallery: Jaguars vs. Cowboys 2026 Season Week 16</title>
+      <link>https://www.jaguars.com/photos/pregame-gallery-jaguars-vs-cowboys-2026-season-week-16</link>
+      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/jaguars/tlyapinmt4cd9lpmkrgg"&gt;</description>
+      <guid isPermaLink="false">https://www.jaguars.com/photos/pregame-gallery-jaguars-vs-cowboys-2026-season-week-16</guid>
+      <pubDate>Sun, 27 Dec 2026 23:29:41 +0000</pubDate>
+    </item>
     <item>
       <title>[49ers] Arrival Photos | 49ers vs. Chiefs: Week 16</title>
       <link>https://www.49ers.com/photos/arrival-photos-49ers-vs-chiefs-week-16</link>
@@ -1404,13 +1411,6 @@
       <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/jsiabxdcdomddftcmvui"&gt;</description>
       <guid isPermaLink="false">https://www.chicagobears.com/photos/arrival-photos-jets-vs-bears-2026-week-4</guid>
       <pubDate>Sun, 04 Oct 2026 14:06:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[colts] Colts arrive at Tottenham Hotspur Stadium</title>
-      <link>https://www.colts.com/photos/indianapolis-colts-arrive-at-tottenham-hotspur-stadium-for-nfl-london-game-against-the-washington-commanders</link>
-      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/colts/xf8b7puwpjhvjzcc9egv"&gt;</description>
-      <guid isPermaLink="false">https://www.colts.com/photos/indianapolis-colts-arrive-at-tottenham-hotspur-stadium-for-nfl-london-game-against-the-washington-commanders</guid>
-      <pubDate>Sun, 04 Oct 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
