@@ -6,7 +6,14 @@
     <description>Arrival photo galleries from all 32 teams</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 22:53:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:51:07 +0000</lastBuildDate>
+    <item>
+      <title>[detroitlions] Lions vs. Giants Week 16 arrival photos</title>
+      <link>https://www.detroitlions.com/photos/lions-vs-giants-week-16-arrival-photos</link>
+      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/j50j5akjp6exanpgrcje"&gt;</description>
+      <guid isPermaLink="false">https://www.detroitlions.com/photos/lions-vs-giants-week-16-arrival-photos</guid>
+      <pubDate>Mon, 28 Dec 2026 23:01:42 +0000</pubDate>
+    </item>
     <item>
       <title>[giants] 📸 Giants arrive for Monday Night Football</title>
       <link>https://www.giants.com/photos/gameday-giants-arrive-for-monday-night-football-x3723</link>
@@ -1403,14 +1410,6 @@
       <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/cardinals/fwrouztkftueunrzauub"&gt;</description>
       <guid isPermaLink="false">https://www.azcardinals.com/photos/arrival-photos-week-4-at-giants</guid>
       <pubDate>Sun, 04 Oct 2026 14:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[tennesseetitans] Player Arrival Photos | 2026 Week 4 at Baltimore Ravens
-</title>
-      <link>https://www.tennesseetitans.com/photos/player-arrival-photos-2026-week-4-at-baltimore-ravens</link>
-      <description>&lt;img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/titans/yxd7s0mn85zjjlpkhvqn"&gt;</description>
-      <guid isPermaLink="false">https://www.tennesseetitans.com/photos/player-arrival-photos-2026-week-4-at-baltimore-ravens</guid>
-      <pubDate>Sun, 04 Oct 2026 14:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
